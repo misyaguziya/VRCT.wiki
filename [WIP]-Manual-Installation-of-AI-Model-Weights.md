@@ -1,9 +1,12 @@
-If the automatic download of AI model weights fails (due to internet restrictions or other reasons), you can manually download and place the necessary files on your system. This guide explains where to put the files and how to create the required folders if they do not already exist.
+If the automatic download of AI model weights fails—due to internet restrictions or other issues—you can manually download and install the necessary files. This guide explains where to place the files and how to create the required directories if they do not already exist.
 
-## AI models structures VRCT
+## AI Models Directory Structure (VRCT)
+
+Below is the directory structure of VRCT:
+
 
 ```
-C:\Users\{YourUsername}\AppData\Local\VRCT or wherever The root of the folder containing VRCT.
+C:\Users\{YourUsername}\AppData\Local\VRCT or wherever the root of the folder containing VRCT is.
 ├── VRCT.exe
 ...
 └── weights
@@ -26,41 +29,42 @@ C:\Users\{YourUsername}\AppData\Local\VRCT or wherever The root of the folder co
         ├── large-v2
         └── large-v3
 ```
-## Models download URLs
+
+## Model Download URLs
 
 ### CTranslate2 (Translation)
-> [!WARNING]  
-> It will download right away when you click the links
 
-[Download m2m100_418m.zip](https://github.com/misyaguziya/VRCT-weights/releases/download/v1.0/m2m100_418m.zip)  
+> [!WARNING]
+> Clicking the links below will initiate an immediate download.
 
-[Download m2m100_12b.zip](https://github.com/misyaguziya/VRCT-weights/releases/download/v1.0/m2m100_12b.zip)  
+- [Direct Download: m2m100_418m.zip](https://github.com/misyaguziya/VRCT-weights/releases/download/v1.0/m2m100_418m.zip)  *(Required)*
+- [Direct Download: m2m100_12b.zip](https://github.com/misyaguziya/VRCT-weights/releases/download/v1.0/m2m100_12b.zip)
 
-or download from this repo release page. [VRCT-weights v1.0.0](https://github.com/misyaguziya/VRCT-weights/releases)  
-[Assets]  
-`m2m100_418m.zip` (Required)  
-`m2m100_12b.zip`
+Alternatively, you can download the files from the [VRCT-weights v1.0.0 release page](https://github.com/misyaguziya/VRCT-weights/releases). In the "Assets" section, you will find:
+- `m2m100_418m.zip` *(Required)*
+- `m2m100_12b.zip`
 
-***
+These files are provided as zip archives. After downloading, unzip them and place the extracted folders in the appropriate directories as shown in the structure above.
 
 ### Whisper (Transcription)
-Download specific whisper models that you want to use. (There is a required model, base.)
+
+Download the specific Whisper models you want to use. Note that the **base** model is required.
 
 - [tiny](https://huggingface.co/Systran/faster-whisper-tiny/tree/main)
-- [base](https://huggingface.co/Systran/faster-whisper-base/tree/main) (Required)
+- [base](https://huggingface.co/Systran/faster-whisper-base/tree/main) *(Required)*
 - [small](https://huggingface.co/Systran/faster-whisper-small/tree/main)
 - [medium](https://huggingface.co/Systran/faster-whisper-medium/tree/main)
 - [large-v1](https://huggingface.co/Systran/faster-whisper-large-v1/tree/main)
 - [large-v2](https://huggingface.co/Systran/faster-whisper-large-v2/tree/main)
 - [large-v3](https://huggingface.co/Systran/faster-whisper-large-v3/tree/main)
 
-Download these files of each models and put them to the same folder. refer to the top [AI models structures VRCT](#ai-models-structures-vrct)
-> [!NOTE]  
-> Some of files will be not found, you can ignore them.
-> probably `preprocessor_config.json`, `vocabulary.json` or `vocabulary.txt`
+For each model, download the files and place them in the appropriate folder following the directory structure above. Typical files include:
 - config.json
 - preprocessor_config.json
 - model.bin
 - tokenizer.json
 - vocabulary.txt
 - vocabulary.json
+
+> [!NOTE]
+> Some files might not be available for every model. If a file is missing, you can safely ignore it.
