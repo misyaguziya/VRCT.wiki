@@ -1,1 +1,1 @@
-Welcome to the VRCT wiki!
+- [Manual Installation of AI Model Weights](https://github.com/misyaguziya/VRCT/wiki/Manual-Installation-of-AI-Model-Weights)
