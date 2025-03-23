@@ -1,4 +1,5 @@
-VRCT cannot handle issues caused by internet restrictions, If the automatic download of AI model weights fails due to these restrictions or other connectivity problems, you can manually download and install the necessary files.
+VRCT cannot handle issues caused by internet restrictions. If the automatic download of AI model weights fails due to these restrictions or other connectivity problems, you can manually download and install the necessary files.
+
 This guide explains where to place the files and how to create the required directories if they do not already exist.
 
 ## AI Models Directory Structure (VRCT)
