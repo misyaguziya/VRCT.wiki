@@ -85,4 +85,8 @@ For example, if you want to use the Whisper model "medium" and config.json is al
 ```json
     "WHISPER_WEIGHT_TYPE": "medium",
 ```
-then you must download and place the medium model weights accordingly.
+then you must download and place the medium model weights accordingly.  
+
+btw, `CTRANSLATE2_WEIGHT_TYPE`is:  
+m2m100_418m -> "small"  
+m2m100_12b -> "large"  
