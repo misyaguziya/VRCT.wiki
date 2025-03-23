@@ -6,7 +6,7 @@ Below is the directory structure of VRCT:
 
 
 ```
-C:\Users\{YourUsername}\AppData\Local\VRCT or wherever the root of the folder containing VRCT is.
+C:\Users\{YourUsername}\AppData\Local\VRCT or wherever the root of the folder containing VRCT.exe is.
 ├── VRCT.exe
 ...
 └── weights
