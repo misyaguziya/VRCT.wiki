@@ -31,9 +31,9 @@ C:\Users\{YourUsername}\AppData\Local\VRCT or wherever the root of the folder co
 ```
 
 ## Model Download URLs
-roughly speaking, VRCT needs 'CTranslate2: m2m100_418m' and 'Whisper: base'.
+roughly speaking, VRCT needs **'CTranslate2: m2m100_418m'** and **'Whisper: base'**.
 
-### CTranslate2 (Translation)
+### - CTranslate2 (Translation)
 > [!WARNING]
 > Clicking the links below will initiate an immediate download.
 
@@ -48,7 +48,7 @@ Alternatively, you can download the files from the [VRCT-weights v1.0.0 release 
 > These files are provided as zip archives. After downloading, unzip them and place the extracted folders in the appropriate directories as shown in the structure above.
 
 
-### Whisper (Transcription)
+### - Whisper (Transcription)
 
 Download the specific Whisper models you want to use. Note that the **base** model is required.
 
@@ -69,7 +69,7 @@ For each model, download the files and place them in the appropriate folder foll
 - vocabulary.json
 
 > [!NOTE]
-> Some files might not be available for every model (probably `preprocessor_config.json`, `vocabulary.json`, or `vocabulary.txt`). If a file is missing, you can safely ignore it.
+> Some files might not be available for every model (probably `preprocessor_config.json`, `vocabulary.json`, or `vocabulary.txt`). If a file is missing, you can safely ignore it, probably.
 
 
 
