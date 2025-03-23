@@ -31,20 +31,22 @@ C:\Users\{YourUsername}\AppData\Local\VRCT or wherever the root of the folder co
 ```
 
 ## Model Download URLs
+roughly speaking, VRCT needs 'CTranslate2: m2m100_418m' and 'Whisper: base'.
 
 ### CTranslate2 (Translation)
-
 > [!WARNING]
 > Clicking the links below will initiate an immediate download.
 
-- [Direct Download: m2m100_418m.zip](https://github.com/misyaguziya/VRCT-weights/releases/download/v1.0/m2m100_418m.zip)  *(Required)*
-- [Direct Download: m2m100_12b.zip](https://github.com/misyaguziya/VRCT-weights/releases/download/v1.0/m2m100_12b.zip)
+- Direct Download: [m2m100_418m.zip](https://github.com/misyaguziya/VRCT-weights/releases/download/v1.0/m2m100_418m.zip)  *(Required)*
+- Direct Download: [m2m100_12b.zip](https://github.com/misyaguziya/VRCT-weights/releases/download/v1.0/m2m100_12b.zip)
 
 Alternatively, you can download the files from the [VRCT-weights v1.0.0 release page](https://github.com/misyaguziya/VRCT-weights/releases). In the "Assets" section, you will find:
 - `m2m100_418m.zip` *(Required)*
 - `m2m100_12b.zip`
 
-These files are provided as zip archives. After downloading, unzip them and place the extracted folders in the appropriate directories as shown in the structure above.
+> [!NOTE]
+> These files are provided as zip archives. After downloading, unzip them and place the extracted folders in the appropriate directories as shown in the structure above.
+
 
 ### Whisper (Transcription)
 
@@ -67,4 +69,20 @@ For each model, download the files and place them in the appropriate folder foll
 - vocabulary.json
 
 > [!NOTE]
-> Some files might not be available for every model. If a file is missing, you can safely ignore it.
+> Some files might not be available for every model (probably `preprocessor_config.json`, `vocabulary.json`, or `vocabulary.txt`). If a file is missing, you can safely ignore it.
+
+
+
+---
+## Still having issues?
+### Check `config.json`
+```json
+    "CTRANSLATE2_WEIGHT_TYPE": "small",
+    "WHISPER_WEIGHT_TYPE": "base",
+```
+Make sure these parameters match the downloaded models and are placed in the correct folder.
+For example, if you want to use the Whisper model "medium" and config.json is already set as:
+```json
+    "WHISPER_WEIGHT_TYPE": "medium",
+```
+then you must download and place the medium model weights accordingly.
