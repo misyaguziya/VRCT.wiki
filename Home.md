@@ -1,2 +1,2 @@
-- Attach Logs & Settings Data [English](https://github.com/misyaguziya/VRCT/wiki/Attach-Logs-&-Settings-Data-%5BEnglish%5D) [日本語]
+- Attach Logs & Settings Data [English](https://github.com/misyaguziya/VRCT/wiki/Attach-Logs-&-Settings-Data-%5BEnglish%5D) [日本語](https://github.com/misyaguziya/VRCT/wiki/%E3%83%AD%E3%82%B0%E3%81%A8%E8%A8%AD%E5%AE%9A%E3%83%87%E3%83%BC%E3%82%BF%E8%B2%BC%E4%BB%98%E6%96%B9%E6%B3%95-%5B%E6%97%A5%E6%9C%AC%E8%AA%9E%5D)
 - [Manual Installation of AI Model Weights](https://github.com/misyaguziya/VRCT/wiki/Manual-Installation-of-AI-Model-Weights)
