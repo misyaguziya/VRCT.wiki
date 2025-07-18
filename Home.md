@@ -1,1 +1,2 @@
+- [Attaching VRCT Logs & Configuration to GitHub Issues](https://github.com/misyaguziya/VRCT/wiki/Attaching-VRCT-Logs-&-Configuration-to-GitHub-Issues)
 - [Manual Installation of AI Model Weights](https://github.com/misyaguziya/VRCT/wiki/Manual-Installation-of-AI-Model-Weights)
