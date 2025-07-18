@@ -20,6 +20,7 @@ Copy bellow line and paste it to explorer address bar.
 If you can launch VRCT and open Settings, you can also click the “Open Config File” button (see image below).
 
 <img width="auto" height="300" alt="スクリーンショット 2025-07-18 112048" src="https://github.com/user-attachments/assets/a613d391-d7c8-40c1-815b-72b5c622b75a" />
+<img width="auto" height="300" alt="スクリーンショット 2025-07-18 112002" src="https://github.com/user-attachments/assets/0eb7eb9a-4f79-4e6b-b71d-8b727cec4d94" />
 
 # How to attach
 Simply drag & drop the three log files (`config.json`, `error.log`, `process.log`) into the GitHub issue’s edit area.
